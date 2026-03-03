@@ -4,7 +4,7 @@ A diagnostic environment for studying reasoning–action coupling in tool-augmen
 ZebraArena measures how effectively models reason under varying information constraints, query budgets, and token pricing signals. Each task in ZebraArena requires a set of critical information which is available only through targeted tool use, yielding an interpretable interface between external information acquisition and deductive reasoning. This design provides deterministic evaluation via unique solutions, and a theoretical optimal query count for measuring efficient tool use. 
  
 ## Overview
-![ZebraArena overview](fig/overall.png)
+![ZebraArena overview](assets/overall.png)
 
 Zebra puzzles (logic grid puzzles) can be viewed as **constraint satisfaction problems (CSPs)**: assign values (e.g., Name/Color/Food/Animal) to `N` houses under **all-different** constraints and a set of logical clues.
 
